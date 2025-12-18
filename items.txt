@@ -1,0 +1,7 @@
+apple 50 95
+banana 30 70
+mango 60 50
+spinach 20 40
+cabbage 25 35
+onion 15 50
+potato 10 110

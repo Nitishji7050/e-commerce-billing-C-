@@ -1,0 +1,2 @@
+ onion 15 10
+ potato 10 10

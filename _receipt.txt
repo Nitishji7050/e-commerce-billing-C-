@@ -1,0 +1,7 @@
+Receipt for: 
+Email: sona123@gmail.com
+Items Purchased:
+- onion | Price: 15 | Qty: 10 | Subtotal: 150
+- potato | Price: 10 | Qty: 10 | Subtotal: 100
+Total: 250
+Thank you for your purchase!
